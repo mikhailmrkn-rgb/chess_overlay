@@ -2,8 +2,9 @@ name: Focus Cat
 
 on:
   push:
-    paths: ["focus_cat/**", ".github/workflows/focus-cat.yml"]
+    branches: ["**"]        # with only `tags` listed, branch pushes would never run it
     tags: ["focus-cat-v*"]
+    paths: ["focus_cat/**", ".github/workflows/focus-cat.yml"]
   pull_request:
     paths: ["focus_cat/**", ".github/workflows/focus-cat.yml"]
   workflow_dispatch:
