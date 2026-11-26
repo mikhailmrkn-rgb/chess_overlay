@@ -1,0 +1,8 @@
+build/
+*.exe
+*.spec
+selftest-home/
+selftest-*.png
+selftest-report.txt
+__pycache__/
+.pytest_cache/
